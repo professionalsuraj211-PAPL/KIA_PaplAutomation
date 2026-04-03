@@ -58,7 +58,8 @@ OVERRIDES = {
     ("Yashodha Automotive LLP", "Jalandhar"): ("Yashodha Kia", "Jalandhar"),
     ("SAS Autowheels Private Limited", "Raebareli"): ("Sas Autowheels Private Limited", "Raebareli"),
     ("B.D.Vanijya Udyog Private Limited", "Kolkata"): ("Bd Vanijaya", "Kolkata"),
-    ("KIA SOUTH AFRICA (PTY) LTD.", "South Africa"): ("Glovis India Anantapur Private Limited", "Chennai port")
+    ("KIA SOUTH AFRICA (PTY) LTD.", "South Africa"): ("Glovis India Anantapur Private Limited", "Chennai port"),
+    ("Automotive Manufacturers Pvt. Ltd.","Bangalore"):("Automotive Manufacturers Pvt. Ltd.","Bangalore")
 }
 
 # ---------- API ----------
